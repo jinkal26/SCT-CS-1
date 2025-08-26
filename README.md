@@ -1,2 +1,3 @@
 # SCT-CS-1
-A Python-based command-line tool for encrypting and decrypting messages using the classical Caesar Cipher algorithm. Built for Skill craft Technology to demonstrate secure coding, CLI design, and cryptographic awareness.
+A dual-mode encryption tool that bridges ancient cryptography with modern design.
+This Python-based command-line utility implements both the classic Caesar Cipher and a modernized variant, allowing users to encrypt and decrypt messages with clarity, flexibility, and educational insight.
