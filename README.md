@@ -1,7 +1,8 @@
 # SCT-CS-1
 A dual-mode encryption tool that bridges ancient cryptography with modern design.
 This Python-based command-line utility implements both the classic Caesar Cipher and a modernized variant, allowing users to encrypt and decrypt messages with clarity, flexibility, and educational insight.
-Ancient caesar cipher tool 
+
+Ancient caesar cipher tool: 
 The Caesar Cipher is a substitution cipher where each letter in the plaintext is shifted a fixed number of places down the alphabet. For example, with a shift of 3:
 - `A` becomes `D`
 - `B` becomes `E`
